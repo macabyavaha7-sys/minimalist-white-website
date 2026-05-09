@@ -1,0 +1,16 @@
+{
+  "name": "apple-guanmu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "postbuild": "node scripts/create-pages-404.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 5220 --strictPort",
+    "test:smoke": "node tests/run-smoke.mjs"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}

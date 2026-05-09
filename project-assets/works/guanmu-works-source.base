@@ -1,0 +1,62 @@
+filters:
+  and:
+    - file.inFolder("灌木办公/作品库")
+    - type == "视频作品"
+formulas:
+  抖音链接: link(链接, "打开抖音")
+properties:
+  file.name:
+    displayName: 作品笔记
+  账号:
+    displayName: 账号
+  标题:
+    displayName: 作品标题
+  发布日期:
+    displayName: 发布日期
+  点赞量:
+    displayName: 点赞
+  评论量:
+    displayName: 评论
+  收藏量:
+    displayName: 收藏
+  分享量:
+    displayName: 分享
+  formula.抖音链接:
+    displayName: 链接
+views:
+  - type: cards
+    name: 作品卡片
+    filters:
+      and:
+        - file.inFolder("灌木办公/作品库")
+    order:
+      - 标题
+      - 账号
+      - 发布日期
+      - 点赞量
+      - 评论量
+      - 收藏量
+      - 分享量
+      - formula.抖音链接
+    sort:
+      - property: 发布日期
+        direction: DESC
+    image: note.封面
+    imageFit: cover
+    imageAspectRatio: 1.333
+    cardSize: 210
+  - type: table
+    name: 数据表
+    order:
+      - 标题
+      - 账号
+      - 发布日期
+      - 点赞量
+      - 评论量
+      - 收藏量
+      - 分享量
+      - formula.抖音链接
+    sort:
+      - property: 发布日期
+        direction: DESC
+    rowHeight: tall

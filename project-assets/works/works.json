@@ -1,0 +1,691 @@
+{
+  "package_name": "灌木作品库本地副本",
+  "generated_at": "2026-05-07T06:46:43.350Z",
+  "source": {
+    "works_dir": "E:/L-One知识库/L-One知识库/灌木办公/作品库",
+    "covers_dir": "E:/L-One知识库/L-One知识库/灌木办公/灌木作品封面",
+    "rule": "读取本地作品库 Markdown 与本地封面，复制到当前项目独立素材目录。"
+  },
+  "works": [
+    {
+      "category": "汉服",
+      "title": "何为衣冠楚楚，30 秒了解汉服文化#一见爱上传统文化",
+      "platform": "抖音",
+      "account": "国翠儿",
+      "publish_date": "2024-05-09 21:07",
+      "metrics": {
+        "likes": "803.8万",
+        "likes_number": 8038000,
+        "favorites": "78.8万",
+        "favorites_number": 788000,
+        "shares": "141.7万",
+        "shares_number": 1417000,
+        "comments": "15.5万",
+        "comments_number": 155000
+      },
+      "cover": {
+        "local_path": "assets/covers/汉服-7366985797238590755.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7366985797238590755.webp",
+        "alt": "汉服作品封面 - 何为衣冠楚楚，30 秒了解汉服文化"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7366985797238590755",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7366985797238590755 - 何为衣冠楚楚，30 秒了解汉服文化#一见爱上传统文化.md",
+        "douyin_id": "7366985797238590755",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "汉服题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "茶叶",
+      "title": "以前玩倒茶，现在玩茶道#一见爱上传统文化 #茶文化 #dou来广东百千万",
+      "platform": "抖音",
+      "account": "名做茶友会",
+      "publish_date": "2023-12-16 20:42",
+      "metrics": {
+        "likes": "753.2万",
+        "likes_number": 7532000,
+        "favorites": "187.2万",
+        "favorites_number": 1872000,
+        "shares": "129.1万",
+        "shares_number": 1291000,
+        "comments": "30.0万",
+        "comments_number": 300000
+      },
+      "cover": {
+        "local_path": "assets/covers/茶叶-7313172041912356130.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7313172041912356130.webp",
+        "alt": "茶叶作品封面 - 以前玩倒茶，现在玩茶道"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7313172041912356130",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7313172041912356130 - 以前玩倒茶，现在玩茶道#一见爱上传统文化 #茶文化 #dou来广东百千万.md",
+        "douyin_id": "7313172041912356130",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "茶叶题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "茶叶",
+      "title": "至此已成艺术，潮汕功夫茶#dou来广东百千万 #茶艺",
+      "platform": "抖音",
+      "account": "名做茶友会",
+      "publish_date": "2023-11-16 19:53",
+      "metrics": {
+        "likes": "408.6万",
+        "likes_number": 4086000,
+        "favorites": "76.5万",
+        "favorites_number": 765000,
+        "shares": "67.4万",
+        "shares_number": 674000,
+        "comments": "20.8万",
+        "comments_number": 208000
+      },
+      "cover": {
+        "local_path": "assets/covers/茶叶-7302026708754959650.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7302026708754959650.webp",
+        "alt": "茶叶作品封面 - 至此已成艺术，潮汕功夫茶"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7302026708754959650",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7302026708754959650 - 至此已成艺术，潮汕功夫茶#dou来广东百千万 #茶艺.md",
+        "douyin_id": "7302026708754959650",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "茶叶题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "茶叶",
+      "title": "30秒带你了解冷泡茶 #中国成都国际非遗节 #我们的精选 #百young非遗计划 #冷泡茶",
+      "platform": "抖音",
+      "account": "名做茶友会",
+      "publish_date": "2025-05-10 19:39",
+      "metrics": {
+        "likes": "359.6万",
+        "likes_number": 3596000,
+        "favorites": "127.6万",
+        "favorites_number": 1276000,
+        "shares": "102.9万",
+        "shares_number": 1029000,
+        "comments": "5.1万",
+        "comments_number": 51000
+      },
+      "cover": {
+        "local_path": "assets/covers/茶叶-7502780270949879098.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7502780270949879098.webp",
+        "alt": "茶叶作品封面 - 30秒带你了解冷泡茶"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7502780270949879098",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7502780270949879098 - 30秒带你了解冷泡茶 #中国成都国际非遗节 #我们的精选 #百young非遗计划 #冷泡茶.md",
+        "douyin_id": "7502780270949879098",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "茶叶题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "围棋",
+      "title": "神之一手： 40 秒学会围棋#围棋 #一见爱上传统文化#青dou计划",
+      "platform": "抖音",
+      "account": "国翠儿",
+      "publish_date": "2024-04-02 22:10",
+      "metrics": {
+        "likes": "266.8万",
+        "likes_number": 2668000,
+        "favorites": "39.1万",
+        "favorites_number": 391000,
+        "shares": "33.6万",
+        "shares_number": 336000,
+        "comments": "6.4万",
+        "comments_number": 64000
+      },
+      "cover": {
+        "local_path": "assets/covers/围棋-7353271780628319522.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7353271780628319522.webp",
+        "alt": "围棋作品封面 - 神之一手： 40 秒学会围棋"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7353271780628319522",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7353271780628319522 - 神之一手： 40 秒学会围棋#围棋 #一见爱上传统文化#青dou计划.md",
+        "douyin_id": "7353271780628319522",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "围棋题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "茶叶",
+      "title": "为什么这么投#泡茶技巧",
+      "platform": "抖音",
+      "account": "名做茶友会",
+      "publish_date": "2023-11-25 16:15",
+      "metrics": {
+        "likes": "222.4万",
+        "likes_number": 2224000,
+        "favorites": "27.6万",
+        "favorites_number": 276000,
+        "shares": "31.9万",
+        "shares_number": 319000,
+        "comments": "11.7万",
+        "comments_number": 117000
+      },
+      "cover": {
+        "local_path": "assets/covers/茶叶-7305310420431064355.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7305310420431064355.webp",
+        "alt": "茶叶作品封面 - 为什么这么投"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7305310420431064355",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7305310420431064355 - 为什么这么投#泡茶技巧.md",
+        "douyin_id": "7305310420431064355",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "茶叶题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "咖啡",
+      "title": "咖啡不再傻傻分不清 #咖啡#中国成都国际非遗节 #百young非遗计划",
+      "platform": "抖音",
+      "account": "名做茶友会",
+      "publish_date": "2025-05-31 10:24",
+      "metrics": {
+        "likes": "215.4万",
+        "likes_number": 2154000,
+        "favorites": "45.1万",
+        "favorites_number": 451000,
+        "shares": "95.9万",
+        "shares_number": 959000,
+        "comments": "4.3万",
+        "comments_number": 43000
+      },
+      "cover": {
+        "local_path": "assets/covers/咖啡-7510430154377334075.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7510430154377334075.webp",
+        "alt": "咖啡作品封面 - 咖啡不再傻傻分不清"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7510430154377334075",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7510430154377334075 - 咖啡不再傻傻分不清 #咖啡#中国成都国际非遗节 #百young非遗计划.md",
+        "douyin_id": "7510430154377334075",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "咖啡题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "京剧",
+      "title": "走进京剧， 30 秒区分，生旦净（末）丑#京剧 #一见爱上传统文化#青dou计划",
+      "platform": "抖音",
+      "account": "国翠儿",
+      "publish_date": "2024-04-13 17:26",
+      "metrics": {
+        "likes": "187.6万",
+        "likes_number": 1876000,
+        "favorites": "19.7万",
+        "favorites_number": 197000,
+        "shares": "17.2万",
+        "shares_number": 172000,
+        "comments": "1.7万",
+        "comments_number": 17000
+      },
+      "cover": {
+        "local_path": "assets/covers/京剧-7357280560726740259.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7357280560726740259.webp",
+        "alt": "京剧作品封面 - 走进京剧， 30 秒区分，生旦净（末）丑"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7357280560726740259",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7357280560726740259 - 走进京剧， 30 秒区分，生旦净（末）丑#京剧 #一见爱上传统文化#青dou计划.md",
+        "douyin_id": "7357280560726740259",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "京剧题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "京剧",
+      "title": "来自戏曲的爱恨情仇 #给世界展示非遗之美 #百young非遗计划 #非遗守护人 #2024抖音非遗大赏",
+      "platform": "抖音",
+      "account": "丝路",
+      "publish_date": "2025-01-17 21:45",
+      "metrics": {
+        "likes": "156.5万",
+        "likes_number": 1565000,
+        "favorites": "13.1万",
+        "favorites_number": 131000,
+        "shares": "12.2万",
+        "shares_number": 122000,
+        "comments": "1.0万",
+        "comments_number": 10000
+      },
+      "cover": {
+        "local_path": "assets/covers/京剧-7460880200763510075.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7460880200763510075.webp",
+        "alt": "京剧作品封面 - 来自戏曲的爱恨情仇"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7460880200763510075",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7460880200763510075 - 来自戏曲的爱恨情仇 #给世界展示非遗之美 #百young非遗计划 #非遗守护人 #2024抖音非遗大赏.md",
+        "douyin_id": "7460880200763510075",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "京剧题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "饮品",
+      "title": "她不该被喝掉，她该被挂进画廊#夏日特饮 #自制饮品",
+      "platform": "抖音",
+      "account": "名做茶友会",
+      "publish_date": "2025-08-01 18:18",
+      "metrics": {
+        "likes": "146.7万",
+        "likes_number": 1467000,
+        "favorites": "30.6万",
+        "favorites_number": 306000,
+        "shares": "43.1万",
+        "shares_number": 431000,
+        "comments": "2.2万",
+        "comments_number": 22000
+      },
+      "cover": {
+        "local_path": "assets/covers/饮品-7533559621349543225.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7533559621349543225.webp",
+        "alt": "饮品作品封面 - 她不该被喝掉，她该被挂进画廊"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7533559621349543225",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7533559621349543225 - 她不该被喝掉，她该被挂进画廊#夏日特饮 #自制饮品.md",
+        "douyin_id": "7533559621349543225",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "饮品题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "茶叶",
+      "title": "极具饱和的40秒，看到就是赚到#茶知识 #泡茶技巧",
+      "platform": "抖音",
+      "account": "名做茶友会",
+      "publish_date": "2023-11-05 18:34",
+      "metrics": {
+        "likes": "138.5万",
+        "likes_number": 1385000,
+        "favorites": "25.4万",
+        "favorites_number": 254000,
+        "shares": "26.4万",
+        "shares_number": 264000,
+        "comments": "5.6万",
+        "comments_number": 56000
+      },
+      "cover": {
+        "local_path": "assets/covers/茶叶-7297924485292854580.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7297924485292854580.webp",
+        "alt": "茶叶作品封面 - 极具饱和的40秒，看到就是赚到"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7297924485292854580",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7297924485292854580 - 极具饱和的40秒，看到就是赚到#茶知识 #泡茶技巧.md",
+        "douyin_id": "7297924485292854580",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "茶叶题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "书法",
+      "title": "文化血脉觉醒了，30s辨别各种书法#国粹 #一见爱上传统文化",
+      "platform": "抖音",
+      "account": "国翠儿",
+      "publish_date": "2024-04-24 19:53",
+      "metrics": {
+        "likes": "103.2万",
+        "likes_number": 1032000,
+        "favorites": "17.1万",
+        "favorites_number": 171000,
+        "shares": "12.0万",
+        "shares_number": 120000,
+        "comments": "2.4万",
+        "comments_number": 24000
+      },
+      "cover": {
+        "local_path": "assets/covers/书法-7361400529026600207.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7361400529026600207.webp",
+        "alt": "书法作品封面 - 文化血脉觉醒了，30s辨别各种书法"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7361400529026600207",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7361400529026600207 - 文化血脉觉醒了，30s辨别各种书法#国粹 #一见爱上传统文化.md",
+        "douyin_id": "7361400529026600207",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "书法题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "皮影",
+      "title": "30秒了解皮影光影艺术，方寸之间，光影不息。#一见爱上传统文化",
+      "platform": "抖音",
+      "account": "国翠儿",
+      "publish_date": "2024-06-15 18:56",
+      "metrics": {
+        "likes": "96.3万",
+        "likes_number": 963000,
+        "favorites": "4.5万",
+        "favorites_number": 45000,
+        "shares": "9.1万",
+        "shares_number": 91000,
+        "comments": "2.0万",
+        "comments_number": 20000
+      },
+      "cover": {
+        "local_path": "assets/covers/皮影-7380682204650802472.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7380682204650802472.webp",
+        "alt": "皮影作品封面 - 30秒了解皮影光影艺术，方寸之间，光影不息。"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7380682204650802472",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7380682204650802472 - 30秒了解皮影光影艺术，方寸之间，光影不息。#一见爱上传统文化.md",
+        "douyin_id": "7380682204650802472",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "皮影题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "茶叶",
+      "title": "学了之后领导面前不词盲#茶知识",
+      "platform": "抖音",
+      "account": "名做茶友会",
+      "publish_date": "2023-09-26 10:08",
+      "metrics": {
+        "likes": "91.5万",
+        "likes_number": 915000,
+        "favorites": "21.0万",
+        "favorites_number": 210000,
+        "shares": "14.2万",
+        "shares_number": 142000,
+        "comments": "2.6万",
+        "comments_number": 26000
+      },
+      "cover": {
+        "local_path": "assets/covers/茶叶-7282950693760060724.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7282950693760060724.webp",
+        "alt": "茶叶作品封面 - 学了之后领导面前不词盲"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7282950693760060724",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7282950693760060724 - 学了之后领导面前不词盲#茶知识.md",
+        "douyin_id": "7282950693760060724",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "茶叶题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "古琴",
+      "title": "一曲肝肠断，天涯何处觅知音#一见爱上传统文化 #非遗守护人 #百young非遗计划",
+      "platform": "抖音",
+      "account": "丝路",
+      "publish_date": "2024-12-05 19:09",
+      "metrics": {
+        "likes": "65.0万",
+        "likes_number": 650000,
+        "favorites": "8.8万",
+        "favorites_number": 88000,
+        "shares": "8.7万",
+        "shares_number": 87000,
+        "comments": "1.0万",
+        "comments_number": 10000
+      },
+      "cover": {
+        "local_path": "assets/covers/古琴-7444883141552082235.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7444883141552082235.webp",
+        "alt": "古琴作品封面 - 一曲肝肠断，天涯何处觅知音"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7444883141552082235",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7444883141552082235 - 一曲肝肠断，天涯何处觅知音#一见爱上传统文化 #非遗守护人 #百young非遗计划.md",
+        "douyin_id": "7444883141552082235",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "古琴题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "唢呐",
+      "title": "30秒学会唢呐 没点才艺能上桌吗？#一见爱上传统文化 #非遗守护人 #抖音非遗计划",
+      "platform": "抖音",
+      "account": "丝路",
+      "publish_date": "2024-10-26 22:43",
+      "metrics": {
+        "likes": "59.2万",
+        "likes_number": 592000,
+        "favorites": "8.4万",
+        "favorites_number": 84000,
+        "shares": "9.1万",
+        "shares_number": 91000,
+        "comments": "1.2万",
+        "comments_number": 12000
+      },
+      "cover": {
+        "local_path": "assets/covers/唢呐-7430095028300664124.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7430095028300664124.webp",
+        "alt": "唢呐作品封面 - 30秒学会唢呐 没点才艺能上桌吗？"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7430095028300664124",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7430095028300664124 - 30秒学会唢呐 没点才艺能上桌吗？#一见爱上传统文化 #非遗守护人 #抖音非遗计划.md",
+        "douyin_id": "7430095028300664124",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "唢呐题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "象棋",
+      "title": "象棋到底怎么下#一见爱上传统文化 #非遗合伙人#抖音非遗计划",
+      "platform": "抖音",
+      "account": "丝路",
+      "publish_date": "2024-10-05 17:28",
+      "metrics": {
+        "likes": "49.1万",
+        "likes_number": 491000,
+        "favorites": "14.3万",
+        "favorites_number": 143000,
+        "shares": "10.6万",
+        "shares_number": 106000,
+        "comments": "1.8万",
+        "comments_number": 18000
+      },
+      "cover": {
+        "local_path": "assets/covers/象棋-7422221089616465215.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7422221089616465215.webp",
+        "alt": "象棋作品封面 - 象棋到底怎么下"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7422221089616465215",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7422221089616465215 - 象棋到底怎么下#一见爱上传统文化 #非遗合伙人#抖音非遗计划.md",
+        "douyin_id": "7422221089616465215",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "象棋题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "汉服",
+      "title": "30秒了解传统婚礼服饰 云想衣裳花想容，来感受老祖宗的审美#一见爱上传统文化 #把非遗穿身上 #非遗守护人 #百young非遗计划",
+      "platform": "抖音",
+      "account": "丝路",
+      "publish_date": "2024-11-17 14:03",
+      "metrics": {
+        "likes": "46.0万",
+        "likes_number": 460000,
+        "favorites": "3.4万",
+        "favorites_number": 34000,
+        "shares": "6.4万",
+        "shares_number": 64000,
+        "comments": 5406,
+        "comments_number": 5406
+      },
+      "cover": {
+        "local_path": "assets/covers/汉服-7438124951112043835.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7438124951112043835.webp",
+        "alt": "汉服作品封面 - 30秒了解传统婚礼服饰 云想衣裳花想容，来感受老祖宗的审美"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7438124951112043835",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7438124951112043835 - 30秒了解传统婚礼服饰 云想衣裳花想容，来感受老祖宗的审美#一见爱上传统文化 #把非遗穿身上 #非遗守护人.md",
+        "douyin_id": "7438124951112043835",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "汉服题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "茶叶",
+      "title": "老祖宗留下的魅力：茶道#国粹 #一见爱上传统文化",
+      "platform": "抖音",
+      "account": "国翠儿",
+      "publish_date": "2024-03-23 20:37",
+      "metrics": {
+        "likes": "44.5万",
+        "likes_number": 445000,
+        "favorites": "7.2万",
+        "favorites_number": 72000,
+        "shares": "7.6万",
+        "shares_number": 76000,
+        "comments": 6479,
+        "comments_number": 6479
+      },
+      "cover": {
+        "local_path": "assets/covers/茶叶-7349536960551111970.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7349536960551111970.webp",
+        "alt": "茶叶作品封面 - 老祖宗留下的魅力：茶道"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7349536960551111970",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7349536960551111970 - 老祖宗留下的魅力：茶道#国粹 #一见爱上传统文化.md",
+        "douyin_id": "7349536960551111970",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "茶叶题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    },
+    {
+      "category": "甜品",
+      "title": "晚安，明天见！睡前给自己炖一碗温柔的牛奶吧！ #双皮奶 #布丁",
+      "platform": "抖音",
+      "account": "名做茶友会",
+      "publish_date": "2025-08-29 22:40",
+      "metrics": {
+        "likes": "32.6万",
+        "likes_number": 326000,
+        "favorites": "10.7万",
+        "favorites_number": 107000,
+        "shares": "8.5万",
+        "shares_number": 85000,
+        "comments": 2398,
+        "comments_number": 2398
+      },
+      "cover": {
+        "local_path": "assets/covers/甜品-7544017350472895801.webp",
+        "obsidian_path": "灌木办公/灌木作品封面/7544017350472895801.webp",
+        "alt": "甜品作品封面 - 晚安，明天见！睡前给自己炖一碗温柔的牛奶吧！"
+      },
+      "video": {
+        "type": "external_link",
+        "provider": "douyin",
+        "url": "https://www.douyin.com/video/7544017350472895801",
+        "note": "当前使用本地作品库记录的抖音公开链接。若网站需要站内直接播放，需替换为已授权的自托管视频。"
+      },
+      "source": {
+        "note": "作品库/7544017350472895801 - 晚安，明天见！睡前给自己炖一碗温柔的牛奶吧！ #双皮奶 #布丁.md",
+        "douyin_id": "7544017350472895801",
+        "data_updated_at": "2026-04-29"
+      },
+      "selection_reason": "甜品题材来自本地灌木作品库，适合用于网站作品陈列和内容能力展示。"
+    }
+  ]
+}
